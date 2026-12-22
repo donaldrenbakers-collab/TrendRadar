@@ -62,6 +62,39 @@ rss:
   - id: google
     name: Google AI
     url: https://blog.google/technology/ai/rss/
+  - id: ez
+    name: 独立开发变现周刊
+    url: https://www.ezindie.com/feed/rss.xml
+  - id: v2
+    name: V2EX 分享创造
+    url: https://www.v2ex.com/feed/create.xml
+  - id: yun
+    name: 运营派
+    url: https://www.yunyingpai.com/feed
+  - id: pm
+    name: 人人都是产品经理
+    url: https://www.woshipm.com/feed
+  - id: buffer
+    name: Buffer 研究
+    url: https://buffer.com/resources/rss/
+  - id: social
+    name: Social Media Today
+    url: https://www.socialmediatoday.com/feeds/news/
+  - id: hug
+    name: Hugging Face
+    url: https://huggingface.co/blog/feed.xml
+  - id: apple
+    name: Apple 开发者公告
+    url: https://developer.apple.com/news/rss/
+  - id: simon
+    name: Simon Willison
+    url: https://simonwillison.net/atom/everything/
+  - id: ruan
+    name: 阮一峰周刊
+    url: https://www.ruanyifeng.com/blog/atom.xml
+  - id: sspai
+    name: 少数派
+    url: https://sspai.com/feed
 web_search:
   enabled: false
   provider: deepseek
