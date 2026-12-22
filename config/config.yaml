@@ -83,9 +83,6 @@ rss:
   - id: hug
     name: Hugging Face
     url: https://huggingface.co/blog/feed.xml
-  - id: apple
-    name: Apple 开发者公告
-    url: https://developer.apple.com/news/rss/
   - id: simon
     name: Simon Willison
     url: https://simonwillison.net/atom/everything/
